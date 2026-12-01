@@ -1,8 +1,12 @@
 [[language]]
 name = "kotlin"
-language-servers = [ "kotlin_lsp", "kotlin-language-server" ]
+language-servers = [ "kotlin_lsp_proxy", "kotlin_lsp", "kotlin-language-server" ]
 
 [language-server.kotlin_lsp]
 command = "intellij-server"
 args = [ "--stdio" ]
+required-root-patterns = [ "settings.gradle", "settings.gradle.kts", "pom.xml", "build.gradle", "build.gradle.kts", "workspace.json" ]
+
+[language-server.kotlin_lsp_proxy]
+command = "kotlin-lsp-proxy.py"
 required-root-patterns = [ "settings.gradle", "settings.gradle.kts", "pom.xml", "build.gradle", "build.gradle.kts", "workspace.json" ]
