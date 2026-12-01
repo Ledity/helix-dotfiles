@@ -1,30 +1,8 @@
 [[language]]
-name = "c"
-formatter = { command = "clang-format", args = [ "--style=file", "--assume-filename=.c", "--fallback-style=WebKit"] }
-auto-format = true
-
-[[language]]
 name = "kotlin"
-formatter = { command = "ktfmt", args = [ "--kotlinlang-style", "-" ] }
-# auto-format = true
 language-servers = [ "kotlin_lsp", "kotlin-language-server" ]
-
-[[language]]
-name = "java"
-formatter = { command = "clang-format", args = [ "--style=file", "--assume-filename=.java", "--fallback-style=Google"] }
-auto-format = true
-
-[[language]]
-name = "groovy"
-language-servers = [ "groovy-language-server" ]
-
-[language-server.groovy-language-server]
-command = "groovy-language-server"
-
-[language-server.kotlin-language-server]
-config = { provideFormatter = false }
 
 [language-server.kotlin_lsp]
 command = "intellij-server"
-args = [ "--sdtio" ]
-required-root-patterns = [ "settings.gradle", "settings.gradle.kts" ]
+args = [ "--stdio" ]
+required-root-patterns = [ "settings.gradle", "settings.gradle.kts", "pom.xml", "build.gradle", "build.gradle.kts", "workspace.json" ]
