@@ -1,7 +1,1 @@
 theme = "adwaita-dark"
-
-[editor]
-auto-completion = false
-
-[keys.insert]
-"C-space" = "completion"
