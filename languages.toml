@@ -1,8 +1,3 @@
-[[language]]
-name = "kotlin"
-# language-servers = [ "kotlin_lsp_proxy", "kotlin_lsp", "kotlin-language-server" ]
-language-servers = [ "kotlin_lsp_proxy", "kotlin-language-server" ]
-
 [language-server.kotlin_lsp]
 command = "intellij-server"
 args = [ "--stdio" ]
