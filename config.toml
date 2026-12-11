@@ -1,1 +1,4 @@
 theme = "adwaita-dark"
+
+[keys.normal]
+"^" = { h = "goto_line_start", l = "goto_line_end" }
