@@ -1,4 +1,4 @@
-theme = "adwaita-dark"
+theme = "rose_pine"
 
 [keys.normal]
 "^" = { h = "goto_line_start", l = "goto_line_end" }
