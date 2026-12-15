@@ -1,4 +1,4 @@
 theme = "rose_pine"
 
-[keys.normal]
-"^" = { h = "goto_line_start", l = "goto_line_end" }
+[keys.normal.g]
+"^" = { h = "extend_to_line_start", l = "extend_to_line_end" }
