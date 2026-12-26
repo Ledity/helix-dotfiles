@@ -5,3 +5,6 @@ line-number = "relative"
 
 [editor.soft-wrap]
 enable = true
+
+[keys.normal]
+"A-w" = ":toggle-option soft-wrap.enable"
